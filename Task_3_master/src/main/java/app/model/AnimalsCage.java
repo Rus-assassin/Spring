@@ -7,9 +7,12 @@ import org.springframework.stereotype.Component;
 @Component
 public class AnimalsCage {
 
+
     @Autowired
     @Qualifier("dog")
     private Animal animal;
+    @Autowired
+    private Timer timer;
 
     @Autowired
     private Timer timer;

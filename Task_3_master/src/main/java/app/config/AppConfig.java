@@ -1,7 +1,10 @@
 package app.config;
 
 import app.model.Cat;
+task_2_spring_2.1.3_complete
 import app.model.Dog;
+
+ task_2_spring_2.1.3
 import app.model.Timer;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
