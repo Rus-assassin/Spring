@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Список машин</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+<h2>Cars</h2>
+<table>
+    <tr>
+        <th>Mark</th>
+        <th>Model</th>
+        <th>Year</th>
+    </tr>
+    <tr th:each="car : ${cars}">
+        <td th:text="${car.mark}">...</td>
+        <td th:text="${car.model}">...</td>
+        <td th:text="${car.year}">...</td>
+    </tr>
+</table>
+</body>
+</html>
